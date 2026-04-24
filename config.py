@@ -1,0 +1,2 @@
+ASSISTANT_NAME = "OSCAR"
+WAKE_WORD = "oscar"
